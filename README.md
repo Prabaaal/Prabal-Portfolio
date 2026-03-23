@@ -12,9 +12,6 @@ This repository contains the source code for my personal interactive 3D portfoli
 - GSAP (Animations)
 - Tailwind CSS / Vanilla CSS
 
-## 📸 Preview
-
-![Portfolio-Preview](public/images/preview.png)
 
 ## 🚀 Running Locally
 
